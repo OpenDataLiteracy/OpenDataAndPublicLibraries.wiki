@@ -3,7 +3,7 @@ Below is a rather aggressive timeline. Built into later weeks is time to catch-u
 **July 6**
 - RQ and abstract written (https://docs.google.com/a/uw.edu/document/d/1TotwgKBG031oAn3WTs1CJ39kWKzMxfn8MWgQvzMvez0/edit?usp=sharing) 
 - Background lit started (https://github.com/nniiicc/Mozilla-WebLit-2017/wiki/Open-Data---Services-&-Analytics-in-Public-Libraries) 
-- Sample population identified 
+- Sample population identified (http://us-city.census.okfn.org/)
 - Divide up finding contact info for sample (https://docs.google.com/a/uw.edu/spreadsheets/d/1rJt9Eava2-GiQP-P4WNmSrDzQ0_D1KDTOVVUrKSS5PM/edit?usp=sharing) 
 
 **July 11**
