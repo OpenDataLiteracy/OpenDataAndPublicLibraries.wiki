@@ -10,11 +10,28 @@ Scupola, A., & Zanfei, A. (2016). Governance and innovation in public sector ser
 
 Sayogo, D. S., Wang, S., & Yuli, S. B. C. (2016, June). The Values of Public Library in Promoting an Open Government Environment. In Proceedings of the 17th International Digital Government Research Conference on Digital Government Research (pp. 481-490). ACM.
 
+## Grey literature 
+Hunt, B. (2016, September 28). The End of the Second Act of Civic Tech. Retrieved July 5, 2017, from https://medium.com/@krues8dr/the-end-of-the-second-act-of-civic-tech-2d8d9c766309 
+
+Revisiting Open Data Practices » Public Libraries Online. (n.d.). Retrieved July 5, 2017, from http://publiclibrariesonline.org/2014/05/revisiting-open-data-practices/
+
+Schuman, D. (2015, June 19). A Rough Guide for Librarians on OpenGov. Retrieved July 5, 2017, from https://medium.com/@danielschuman/a-rough-guide-for-librarians-on-opengov-42108199a4e4#.ibo8ydmbn
+
+Why Libraries Should Maintain the Open Data of Their Communities – Librarian of Things. (n.d.). Retrieved July 5, 2017, from https://librarian.aedileworks.com/2016/11/11/why-libraries-should-maintain-the-open-data-of-their-communities/
+
+## Library + Open Data Projects 
+Projects | Library Innovation Lab (Harvard): http://lil.law.harvard.edu/projects/ 
+
+Open Data to Open Knowledge (Boston Public Library): https://knightfoundation.org/grants/201550349/
+
+Chattanooga Open Data Portal: https://data.chattlibrary.org/
+
+Free Government Information: http://freegovinfo.info/node/10
+
 ## Sampling strategy for survey 
 
 - USA cities: http://us-city.census.okfn.org/  
 - Canadian cities: https://publicsectordigest.com/2016-open-cities-index-top-20-results 
-
 
 ## Research Questions
 
