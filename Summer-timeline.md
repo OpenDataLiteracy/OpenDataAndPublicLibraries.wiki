@@ -1,7 +1,7 @@
 Below is a rather aggressive timeline. Built into later weeks is time to catch-up on outstanding writing tasks. The most pressing need is to build out instruments for data collection (survey and questionnaire for use cases). 
 
 **July 6**
-- RQ and abstract written
+- RQ and abstract written (https://docs.google.com/a/uw.edu/document/d/1TotwgKBG031oAn3WTs1CJ39kWKzMxfn8MWgQvzMvez0/edit?usp=sharing) 
 - Background lit started
 - Sample population identified 
 - Divide up finding contact info for sample (https://docs.google.com/a/uw.edu/spreadsheets/d/1rJt9Eava2-GiQP-P4WNmSrDzQ0_D1KDTOVVUrKSS5PM/edit?usp=sharing) 
