@@ -4,7 +4,7 @@ Below is a rather aggressive timeline. Built into later weeks is time to catch-u
 - RQ and abstract written
 - Background lit started
 - Sample population identified 
-- Divide up finding contact info for sample
+- Divide up finding contact info for sample (https://docs.google.com/a/uw.edu/spreadsheets/d/1rJt9Eava2-GiQP-P4WNmSrDzQ0_D1KDTOVVUrKSS5PM/edit?usp=sharing) 
 
 **July 11**
 - Survey draft complete
