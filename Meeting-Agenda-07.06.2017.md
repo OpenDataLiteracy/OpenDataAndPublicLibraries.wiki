@@ -1,6 +1,8 @@
 # Schedule for this week: July 6 
 
-RQ and abstract written (https://docs.google.com/a/uw.edu/document/d/1TotwgKBG031oAn3WTs1CJ39kWKzMxfn8MWgQvzMvez0/edit?usp=sharing)
+**RQ and abstract**
+
+- Notes here: https://docs.google.com/a/uw.edu/document/d/1TotwgKBG031oAn3WTs1CJ39kWKzMxfn8MWgQvzMvez0/edit?usp=sharing
 
 Open data services (through survey)
 - What patron support do public libraries in the United States currently offer regarding the use of open data?
@@ -14,19 +16,22 @@ Literacies (through concept mapping):
 
 - How do web literacies support open data use? How can libraries best leverage MWL framework to support open data use by non-experts? 
 
-Background lit started (https://github.com/nniiicc/Mozilla-WebLit-2017/wiki/Open-Data---Services-&-Analytics-in-Public-Libraries)
+**Background lit started**
 
-Sample population identified (http://us-city.census.okfn.org/)
+-  Lit review documents (in Zotero group): https://www.zotero.org/groups/1514094/od__libraries?token=dd979227cfefe3881d30d6b271098409
+- Lit review notes: https://docs.google.com/document/d/1drhs8-SdfILHQFdw-b7hpHGbhQRVx2K9auJNNRjPZp4/edit 
 
-Divide up finding contact info for sample (https://docs.google.com/a/uw.edu/spreadsheets/d/1rJt9Eava2-GiQP-P4WNmSrDzQ0_D1KDTOVVUrKSS5PM/edit?usp=sharing)
+**Sample population**
+
+- Divide up finding contact info for sample (https://docs.google.com/a/uw.edu/spreadsheets/d/1rJt9Eava2-GiQP-P4WNmSrDzQ0_D1KDTOVVUrKSS5PM/edit?usp=sharing)
 
 # Schedule for next week: July 11
 
-- Survey draft complete 
+- Survey draft for July 9th meeting
 
 - - Sections to add: E-Gov or E-Democracy support; Digital Literacy trainings (more generally); Strategic Initiatives around civic engagement; Technology accessibility (what kinds of hardware are available within a library system)
 
-- Questionnaire for interviews (and sampling strategy identified)
+- Questionnaire for interviews
 
 - - 10 general themes that outline the flow of a semi-structured interview
 
