@@ -1,4 +1,4 @@
-1. Schedule for this week: July 6 
+# Schedule for this week: July 6 
 
 RQ and abstract written (https://docs.google.com/a/uw.edu/document/d/1TotwgKBG031oAn3WTs1CJ39kWKzMxfn8MWgQvzMvez0/edit?usp=sharing)
 
@@ -20,7 +20,7 @@ Sample population identified (http://us-city.census.okfn.org/)
 
 Divide up finding contact info for sample (https://docs.google.com/a/uw.edu/spreadsheets/d/1rJt9Eava2-GiQP-P4WNmSrDzQ0_D1KDTOVVUrKSS5PM/edit?usp=sharing)
 
-2. Schedule for next week: July 11
+# Schedule for next week: July 11
 
 - Survey draft complete
 
