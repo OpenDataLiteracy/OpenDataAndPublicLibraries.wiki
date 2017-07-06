@@ -22,15 +22,25 @@ Divide up finding contact info for sample (https://docs.google.com/a/uw.edu/spre
 
 # Schedule for next week: July 11
 
-- Survey draft complete
+- Survey draft complete 
+
+- - Sections to add: E-Gov or E-Democracy support; Digital Literacy trainings (more generally); Strategic Initiatives around civic engagement; Technology accessibility (what kinds of hardware are available within a library system)
 
 - Questionnaire for interviews (and sampling strategy identified)
 
+- - 10 general themes that outline the flow of a semi-structured interview
+
 - IRB draft
+
+- - Nic's to-do
 
 - Some conversation still to be had about next steps with SPL
 
+- - Tuesday 11am meeting with Sarah and David
+
+- Pilot of survey and interview with Carnegie Library and SPL 
 
 ---
 
 **Notes**
+
