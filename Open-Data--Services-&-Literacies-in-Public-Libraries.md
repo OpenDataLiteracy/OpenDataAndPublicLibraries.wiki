@@ -1,3 +1,18 @@
+## Research Questions
+
+Open data services (through survey)
+- What patron support do public libraries in the United States currently offer regarding the use of open data?
+
+Support for Open Data Use (through case studies)
+- What difficulties do public libraries in the US face in supporting open data use in public libraries? 
+- What contributes to the success of open data support provided by public libraries?
+- How can public libraries in the US better support public use of open data?
+
+Literacies (through concept mapping):
+
+- How do web literacies support open data use? How can libraries best leverage MWL framework to support open data use by non-experts? 
+
+
 ## Relevant literature 
 
 Jaeger, P. T. (2009). Public libraries and local e-government. Handbook on Research on Strategies for Local E-Government Adoption and Implementation: Comparative Studies, 647–660.
@@ -50,13 +65,10 @@ Practically we can realize these goals through:
 As well as developing better understanding of how public libraries are supporting open data initiatives:
  
 2. Survey of public libraries in NA around open data support (electronic) - [ need to develop questionnaire ]
+
 3. Case study development (interview / document analysis) of identified public libraries that are already doing this type of work - [ need to develop questionnaire / instrument ] 
 
 ## Sampling strategy for survey 
 
 - USA cities: http://us-city.census.okfn.org/  
 - Canadian cities: https://publicsectordigest.com/2016-open-cities-index-top-20-results 
-
-## Research Questions
-
-[ in development ] 
