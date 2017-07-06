@@ -28,17 +28,7 @@ Chattanooga Open Data Portal: https://data.chattlibrary.org/
 
 Free Government Information: http://freegovinfo.info/node/10
 
-## Sampling strategy for survey 
-
-- USA cities: http://us-city.census.okfn.org/  
-- Canadian cities: https://publicsectordigest.com/2016-open-cities-index-top-20-results 
-
-## Research Questions
-
-1. Support for Open Data Use
-2. 
-
-## Conceptual steps
+## Conceptual steps (very rough sketch of logic) 
 
 1. Open data scholarship often focuses on accessibility, quality, or role of public records release... '
 2. Far less work done on use of open data by citizens
@@ -51,8 +41,22 @@ Free Government Information: http://freegovinfo.info/node/10
 Goal of this work is as follows: 
 1. Understand how (or, if) public libraries in NA are supporting civic engagement with open data
 2. Explore successful models for common themes, best practices, and needed skills gaps. 
-3. Map needed skills to related models of 21st librarian skills 
+3. Map needed skills to related models of 21st librarian skills + Web literacy framework from Mozilla
 
-Practically this we can realize these goals through:
-1. Survey (electronic) - need to develop questionnaire
-2. Case study development (interview / document analysis) - need to develop questionnaire / instrument
+Practically we can realize these goals through:
+
+1. Hosting event in collaboration with SPL training librarians and general public on Open Data Literacy 101 type information. Following these events will be open working sessions with out team to identify types of projects meaningful, useful, applicable to community members in attendance. (working notes here: https://github.com/OpenDataLiteracy/SPL-2017/wiki/ODL-Workshop-Event-Planning)
+
+As well as developing better understanding of how public libraries are supporting open data initiatives:
+ 
+2. Survey of public libraries in NA around open data support (electronic) - [ need to develop questionnaire ]
+3. Case study development (interview / document analysis) of identified public libraries that are already doing this type of work - [ need to develop questionnaire / instrument ] 
+
+## Sampling strategy for survey 
+
+- USA cities: http://us-city.census.okfn.org/  
+- Canadian cities: https://publicsectordigest.com/2016-open-cities-index-top-20-results 
+
+## Research Questions
+
+[ in development ] 
