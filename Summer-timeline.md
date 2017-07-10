@@ -7,8 +7,8 @@ Below is a rather aggressive timeline. Built into later weeks is time to catch-u
 - Divide up finding contact info for sample (https://docs.google.com/a/uw.edu/spreadsheets/d/1rJt9Eava2-GiQP-P4WNmSrDzQ0_D1KDTOVVUrKSS5PM/edit?usp=sharing) 
 
 **July 11**
-- Survey draft complete
-- Questionnaire for interviews (and sampling strategy identified)
+- Survey draft complete (https://docs.google.com/document/d/1v9poigCUcIz7_zmzXU_e9BQ14VY8XobW3aSA5l8qNX8/edit) 
+- Questionnaire for interviews (and sampling strategy identified) (https://docs.google.com/document/d/1S3TPO97R501WMeoXbW0vuE273rNDU7PjN3PnxyGp6-M/edit) 
 - IRB draft
 
 - Some conversation still to be had about next steps with SPL
