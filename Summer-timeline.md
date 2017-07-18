@@ -14,11 +14,11 @@ Below is a rather aggressive timeline. Built into later weeks is time to catch-u
 - Some conversation still to be had about next steps with SPL
 
 **July 18**
-- Survey refined and piloted with SPL (David C)
-- Literature review materials gathered
+- Survey refined and piloted with SPL (David C) (https://docs.google.com/document/d/1v9poigCUcIz7_zmzXU_e9BQ14VY8XobW3aSA5l8qNX8/edit) 
+- Literature review materials gathered (https://docs.google.com/document/d/1drhs8-SdfILHQFdw-b7hpHGbhQRVx2K9auJNNRjPZp4/edit)
 - File IRB 
-- Draft Abstract, outline for Background
-- Sample id's finished
+- Draft Abstract, outline for Background (https://docs.google.com/document/d/15l7px_gc23lszfQ2un24-yKH2oMwqksb1expQQvAt78/edit) 
+- Sample id's finished (https://docs.google.com/spreadsheets/d/1rJt9Eava2-GiQP-P4WNmSrDzQ0_D1KDTOVVUrKSS5PM/edit#gid=0)
 
 **July 25**
 - Draft Background
