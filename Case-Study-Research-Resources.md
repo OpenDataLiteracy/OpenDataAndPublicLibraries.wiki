@@ -2,8 +2,8 @@
 
 General overviews:
 
-- Yin, R. K. (2013). Case study research: Design and methods. Sage publications. [ePub]() ... Yin's book is really the foundation of case study research, and many disciplines view this as the gold standard for case study research design.
-- Gerring, J. (2006). Case study research: Principles and practices. Cambridge University Press. [PDF]() Gerring is a very good second to Yin, with a focus that is more solidly grounded in political science. Case study selection is a particular strength of this book.
+- Yin, R. K. (2013). Case study research: Design and methods. Sage publications. [ePub is in code repo] ... Yin's book is really the foundation of case study research, and many disciplines view this as the gold standard for case study research design.
+- Gerring, J. (2006). Case study research: Principles and practices. Cambridge University Press. [PDF is in code repo] Gerring is a very good second to Yin, with a focus that is more solidly grounded in political science. Case study selection is a particular strength of this book.
 
 Misconceptions:
 - Bent Flyvbjerg, "Five Misunderstandings About Case-Study Research,"Qualitative Inquiry, vol. 12, no. 2, April 2006, pp. 219-245.DOI: 10.1177/1077800405284363Link to published article: http://qix.sagepub.com/content/12/2/219.abstract
@@ -18,5 +18,5 @@ Longer works of case study research.
 
 My go-to for case study research is Howard Becker. For a number of reasons, but most saliently because Becker asks "How" research questions. Meaning he is often concerned with procedural aspects of how a thing comes to be seen by society in the way that it does.  
 
-- Becker, H. S. (2008). Outsiders. Simon and Schuster. [PDF]()
-- Becker, H. S. (1982). Art worlds. Univ of California Press. [PDF]()
+- Becker, H. S. (2008). Outsiders. Simon and Schuster. [PDF is in code repo]
+- Becker, H. S. (1982). Art worlds. Univ of California Press. [PDF - looking will add to code repo]
