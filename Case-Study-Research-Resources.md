@@ -1,6 +1,6 @@
-#Case Study Research
 
-General overviews:
+
+Books:
 
 - Yin, R. K. (2013). Case study research: Design and methods. Sage publications. [ePub is in code repo] ... Yin's book is really the foundation of case study research, and many disciplines view this as the gold standard for case study research design.
 - Gerring, J. (2006). Case study research: Principles and practices. Cambridge University Press. [PDF is in code repo] Gerring is a very good second to Yin, with a focus that is more solidly grounded in political science. Case study selection is a particular strength of this book.
