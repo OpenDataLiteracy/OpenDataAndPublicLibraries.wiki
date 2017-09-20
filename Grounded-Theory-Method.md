@@ -1,10 +1,10 @@
-A good starting point: 
+**Start here:**
 
 - Muller, M. J., & Kogan, S. (2010). Grounded theory method in HCI and CSCW. Cambridge: IBM Center for Social Software, 1-46. (see repo for PDF)
 
 I especially like this because Muller unpacks brief history of GT, and gives good examples of its utility for CSCW research. This is very accessible, but it also glosses over some key issues that, if you take GT seriously, are worth better understanding. 
 
-The classic texts:
+**Classics:**
 
 - The Discovery of Grounded Theory Strategies for Qualitative Research Barney G. Glaser and Anselm L, Strauss (see repo for PDF) 
 
@@ -13,6 +13,9 @@ This is the canonical text on GT... but also very controversial in terms of Glas
 (Strauss and Corbin or Charmaz (below) are much more accessible IMHO - but I would be doing a grave disservice if I didn't at least link to this one). 
 
 - Strauss, A., & Corbin, J. (1994). Grounded theory methodology. Handbook of qualitative research, 17, 273-85. (see document in repo)
+
+
+**Helpful:**
 
 - Charmaz, Kathy. Constructing grounded theory. Sage, 2014. (see document in repo) 
 
