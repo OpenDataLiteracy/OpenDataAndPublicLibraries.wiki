@@ -1,6 +1,6 @@
 **Start here:**
 
-- Muller, M. J., & Kogan, S. (2010). Grounded theory method in HCI and CSCW. Cambridge: IBM Center for Social Software, 1-46. (see repo for PDF)
+- Muller, M. J., & Kogan, S. (2010). Grounded theory method in HCI and CSCW. Cambridge: IBM Center for Social Software, 1-46. [PDF](https://github.com/OpenDataLiteracy/OpenDataAndPublicLibraries/blob/master/TR2010.09%20Grounded%20Theory%20Method%20in%20HCI%20and%20CSCW.pdf)
 
 I especially like this because Muller unpacks brief history of GT, and gives good examples of its utility for CSCW research. This is very accessible, but it also glosses over some key issues that, if you take GT seriously, are worth better understanding. 
 
